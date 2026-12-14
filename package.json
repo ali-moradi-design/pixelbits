@@ -18,10 +18,10 @@
     "release": "turbo run build --filter=pixelbits && changeset publish"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@changesets/changelog-github": "1.0.1",
-    "@changesets/cli": "3.0.3",
-    "turbo": "2.11.10",
+    "@biomejs/biome": "2.6.10",
+    "@changesets/changelog-github": "2.0.0",
+    "@changesets/cli": "3.1.0",
+    "turbo": "2.11.14",
     "typescript": "7.0.2",
     "yaml": "2.9.1"
   }
